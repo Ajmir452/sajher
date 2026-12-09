@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>সাঁঝের বাতি</title>
+<meta name="claude:search" content="Premium Bengali menu website for a tea stall called Sanjher Bati (সাঁঝের বাতি). A glowing brass lantern over a midnight-indigo hero, two signature teas as feature cards, then grouped price lists for teas, milk drinks and jhalmuri in taka. Gold and indigo, like a boutique chai café menu. Customers add items with steppers, enter a table number and send the order through WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7efdd; --ink:#1a2140; --muted:#5f6683; --line:#d3c19a; --gold:#9a5b10; --card:#fffaf0; --cardline:#e2cf9f;
+  --serif:"Tiro Bangla","Noto Serif Bengali",Georgia,serif;
+  --sans:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1530; --ink:#f4e8cf; --muted:#a7aec8; --line:#2f3a5e; --gold:#e8b858; --card:#161e3f; --cardline:#3a4670;}
+}
+:root[data-theme="dark"]{--bg:#0f1530; --ink:#f4e8cf; --muted:#a7aec8; --line:#2f3a5e; --gold:#e8b858; --card:#161e3f; --cardline:#3a4670;}
+html{background:#0b1024;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+
+.hero{position:relative;overflow:hidden;text-align:center;color:#f4e8cf;padding:44px 20px 72px;
+  background:radial-gradient(ellipse 80% 55% at 50% 30%,#2c2f58 0%,#161c3b 55%,#0b1024 100%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(to bottom,transparent,#0b1024 120%);pointer-events:none}
+.glow{position:absolute;left:50%;top:70px;width:380px;height:380px;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,196,90,.38) 0%,rgba(255,170,60,.14) 40%,transparent 68%);animation:flicker 5s ease-in-out infinite}
+.lantern{position:relative;width:104px;height:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 0 18px rgba(255,190,80,.55))}
+@keyframes flicker{0%,100%{opacity:1}35%{opacity:.8}60%{opacity:1}80%{opacity:.88}}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}}
+h1{position:relative;font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,16vw,5.8rem);line-height:1.15;margin:0;letter-spacing:.01em;
+  background:linear-gradient(180deg,#fff1c9 10%,#e8b858 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{position:relative;margin:12px auto 0;max-width:19em;color:#cfd2e3;font-size:1.05rem}
+.rule{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;margin:26px auto 0;width:200px}
+.rule i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#e8b858)}
+.rule i:last-child{background:linear-gradient(270deg,transparent,#e8b858)}
+.rule b{width:7px;height:7px;background:#e8b858;transform:rotate(45deg)}
+
+main{max-width:640px;margin:0 auto;padding:40px 20px 24px}
+.sect-title{font-family:var(--serif);font-weight:400;font-size:1.9rem;margin:0 0 4px}
+.sub{margin:0 0 26px;color:var(--muted);font-size:.98rem}
+
+.sig{display:grid;gap:14px;margin-bottom:44px}
+@media(min-width:560px){.sig{grid-template-columns:1fr 1fr}}
+.card{position:relative;padding:22px 20px 20px;border-radius:18px;background:var(--card);border:1px solid var(--cardline);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#9a5b10,#e8b858,#9a5b10)}
+.card .em{font-size:2rem;line-height:1}
+.card h3{font-family:var(--serif);font-weight:400;font-size:1.4rem;margin:12px 0 4px;line-height:1.35}
+.card p{margin:0 0 14px;color:var(--muted);font-size:.98rem}
+.card .price{font-family:var(--serif);font-size:1.6rem;color:var(--gold)}
+
+.group{margin-bottom:34px}
+.group h3{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:0 0 8px;color:var(--gold)}
+.group h3::after{content:"";flex:1;height:1px;background:var(--line)}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:baseline;gap:10px;padding:12px 0}
+li+li{border-top:1px solid var(--line)}
+.e{font-size:1.4rem;line-height:1;flex:none;width:1.8rem;text-align:center}
+.name{font-weight:500;font-size:1.15rem}
+.dots{flex:1;min-width:14px;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.price{font-family:var(--serif);font-size:1.25rem;color:var(--gold);white-space:nowrap}
+.price.ask{font-family:var(--sans);font-size:.95rem;color:var(--muted)}
+
+footer{background:#0b1024;color:#a7aec8;text-align:center;padding:36px 20px 44px}
+footer strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.5rem;color:#e8b858;margin-bottom:4px}
+footer span{font-size:.98rem}
+[hidden]{display:none!important}
+:root{--err:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--err:#ff8f80}}
+:root[data-theme="dark"]{--err:#ff8f80}
+.step{display:inline-flex;align-items:center;gap:6px;flex:none}
+.step button{width:34px;height:34px;border-radius:50%;border:1px solid var(--cardline);background:transparent;color:var(--gold);font:600 1.2rem/1 var(--sans);cursor:pointer}
+.step .add{width:auto;padding:0 14px;border-radius:17px;font-size:.95rem}
+.step .n{min-width:1.3em;text-align:center;font-weight:600}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.order{margin-top:10px;padding:22px 20px 24px;border-radius:18px;background:var(--card);border:1px solid var(--cardline)}
+.lines{margin-bottom:6px}
+.lines li{justify-content:space-between;padding:9px 0;font-size:1.05rem}
+.tot{display:flex;justify-content:space-between;padding:12px 0 18px;font-size:1.15rem;border-top:2px solid var(--line)}
+.tot b{font-family:var(--serif);color:var(--gold);font-size:1.4rem;font-weight:400}
+.order label{display:block;font-weight:500;margin-bottom:6px}
+.order input{width:100%;font:inherit;font-size:1.15rem;padding:12px 14px;border-radius:12px;border:1px solid var(--cardline);background:var(--bg);color:var(--ink)}
+.order input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.err{margin:10px 0 0;color:var(--err);font-size:.98rem}
+.wa{display:block;text-align:center;background:#1c9c4f;color:#fff;font-weight:600;font-size:1.1rem;padding:15px;border-radius:14px;text-decoration:none;margin-top:16px}
+.wa:focus-visible,.step button:focus-visible,.bar button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:#0b1024;color:#f4e8cf;border-top:1px solid #2f3a5e;transform:translateY(110%);transition:transform .25s}
+.bar.show{transform:none}
+.bar button{font:600 1rem var(--sans);background:#e8b858;color:#1a2140;border:0;border-radius:22px;padding:11px 20px;cursor:pointer}
+body.has-bar footer{padding-bottom:110px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <svg class="lantern" viewBox="0 0 100 150" role="img" aria-label="জ্বলন্ত লণ্ঠন">
+    <defs>
+      <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#8a5a1c"/><stop offset=".5" stop-color="#f0c36a"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+      <radialGradient id="fl" cx=".5" cy=".62" r=".6"><stop offset="0" stop-color="#fff6d6"/><stop offset=".5" stop-color="#ffc85a"/><stop offset="1" stop-color="#e07f1f" stop-opacity=".55"/></radialGradient>
+    </defs>
+    <path d="M38 22c0-12 24-12 24 0" fill="none" stroke="url(#br)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M30 34h40l-6-12H36z" fill="url(#br)"/>
+    <rect x="30" y="34" width="40" height="7" rx="2" fill="url(#br)"/>
+    <path d="M33 41h34c4 14 6 30 6 44 0 14-3 24-8 33H35c-5-9-8-19-8-33 0-14 2-30 6-44z" fill="url(#fl)" stroke="url(#br)" stroke-width="2.5"/>
+    <path d="M50 108c-9-6-11-17-4-27 2 6 5 7 8 3 6 8 5 18-4 24z" fill="#fff8e0" opacity=".95"/>
+    <rect x="27" y="118" width="46" height="9" rx="3" fill="url(#br)"/>
+    <rect x="23" y="127" width="54" height="8" rx="3" fill="url(#br)"/>
+  </svg>
+  <h1>সাঁঝের বাতি</h1>
+  <p class="tag">সন্ধ্যার আড্ডা জমুক গরম চা আর ঝালমুড়িতে</p>
+  <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+</header>
+
+<main>
+  <h2 class="sect-title">আমাদের সেরা দুটি</h2>
+  <p class="sub">যারা প্রথমবার আসেন, তাঁদের জন্য</p>
+  <div class="sig">
+    <article class="card"><span class="em">☕</span><h3>মালাই চা</h3><p>ঘন দুধ আর মালাইয়ের কোমল স্বাদ</p><span class="price">৳২০</span></article>
+    <article class="card"><span class="em">🫖</span><h3>পোড়া রুটি সরের চা</h3><p>পোড়া রুটির ঘ্রাণ আর সরের মিলন</p><span class="price">৳৩০</span></article>
+  </div>
+
+  <h2 class="sect-title">পুরো মেনু</h2>
+  <p class="sub">দাম টাকায়। পছন্দের পাশে “যোগ করুন” চাপুন, তারপর WhatsApp-এ অর্ডার পাঠান।</p>
+
+  <section class="group">
+    <h3>চা</h3>
+    <ul>
+      <li><span class="e">🥛</span><span class="name">দুধ চা</span><span class="dots"></span><span class="price">৳১০</span></li>
+      <li><span class="e">🌿</span><span class="name">আদা চা</span><span class="dots"></span><span class="price">৳১৫</span></li>
+      <li><span class="e">🍋</span><span class="name">লেমন পাওয়ার টি</span><span class="dots"></span><span class="price">৳১৫</span></li>
+      <li><span class="e">☕</span><span class="name">বুলেট চা</span><span class="dots"></span><span class="price">৳২০</span></li>
+      <li><span class="e">☕</span><span class="name">মালাই চা</span><span class="dots"></span><span class="price">৳২০</span></li>
+      <li><span class="e">🫖</span><span class="name">পোড়া রুটি সরের চা</span><span class="dots"></span><span class="price">৳৩০</span></li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <h3>দুধ আর ঠান্ডা</h3>
+    <ul>
+      <li><span class="e">🥤</span><span class="name">লাচ্ছি</span><span class="dots"></span><span class="price">৳২০</span></li>
+      <li><span class="e">🥛</span><span class="name">দুধ ডেনিস</span><span class="dots"></span><span class="price">৳২৫</span></li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <h3>মুখরোচক</h3>
+    <ul>
+      <li><span class="e">🌶️</span><span class="name">ঝালমুড়ি</span><span class="dots"></span><span class="price ask">দাম টেবিলে</span></li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <h3>অন্যান্য</h3>
+    <ul>
+      <li><span class="e">🚬</span><span class="name">ক্যামেল</span><span class="dots"></span><span class="price">৳১২</span></li>
+    </ul>
+  </section>
+  <section class="order" id="order">
+    <h2 class="sect-title">আপনার অর্ডার</h2>
+    <p class="sub" id="empty">মেনু থেকে পছন্দের আইটেম যোগ করুন</p>
+    <p class="sub">পেমেন্ট: খাবার পরিবেশনের / খাওয়া শেষে</p>
+    <ul id="lines" class="lines"></ul>
+    <div class="tot" id="totrow" hidden><span>মোট</span><b id="total"></b></div>
+    <label for="table">টেবিল নম্বর</label>
+    <input id="table" type="text" inputmode="numeric" autocomplete="off" placeholder="যেমন ৫">
+    <p class="err" id="err" role="alert" hidden></p>
+    <a id="wa" class="wa" href="#" target="_blank" rel="noopener">WhatsApp-এ অর্ডার পাঠান</a>
+  </section>
+</main>
+
+<footer>
+  <strong>সাঁঝের বাতি</strong>
+  <span>এক কাপ চায়ে সন্ধ্যা শুরু</span>
+</footer>
+<div class="bar" id="bar"><span id="barText"></span><button type="button" id="barBtn">অর্ডার দেখুন</button></div>
+<script>
+(function(){
+// এখানে দোকানের WhatsApp নম্বর বসান (দেশের কোড সহ, + ছাড়া), যেমন 8801712345678
+var WA="8801718666108";
+var BN="০১২৩৪৫৬৭৮৯";
+function bn(n){return String(n).replace(/\d/g,function(d){return BN[d]})}
+function en(s){return s.replace(/[০-৯]/g,function(c){return BN.indexOf(c)})}
+var items={},cart={},list=[];
+function stepper(name){var s=document.createElement('span');s.className='step';s.dataset.item=name;return s}
+document.querySelectorAll('.group li').forEach(function(li){
+  var name=li.querySelector('.name').textContent.trim(),p=li.querySelector('.price');
+  var ask=p.classList.contains('ask');
+  items[name]={price:ask?0:parseInt(en(p.textContent.replace(/[^০-৯0-9]/g,'')),10),ask:ask};
+  list.push(name);li.appendChild(stepper(name));
+});
+document.querySelectorAll('.card').forEach(function(c){
+  var name=c.querySelector('h3').textContent.trim(),p=c.querySelector('.price');
+  // Signature-card items must also be included in the cart calculation.
+  items[name]={price:parseInt(en(p.textContent.replace(/[^০-৯0-9]/g,'')),10),ask:false};
+  list.push(name);
+  var row=document.createElement('div');row.className='crow';p.replaceWith(row);row.appendChild(p);row.appendChild(stepper(name));
+});
+var $=function(id){return document.getElementById(id)};
+var tableEl=$('table');
+try{var saved=localStorage.getItem('sb-table');if(saved)tableEl.value=saved}catch(e){}
+function build(){
+  var lines=[],total=0,count=0,ask=false,msg=['সাঁঝের বাতি-তে নতুন অর্ডার','টেবিল নম্বর: '+(tableEl.value.trim()||'—'),'পেমেন্ট: খাবার পরিবেশনের / খাওয়া শেষে'];
+  list.forEach(function(n){
+    var q=cart[n];if(!q)return;var it=items[n];count+=q;
+    if(it.ask){ask=true;lines.push([n+' × '+bn(q),'দাম টেবিলে']);msg.push('- '+n+' × '+bn(q)+' (দাম টেবিলে)')}
+    else{var t=it.price*q;total+=t;lines.push([n+' × '+bn(q),'৳'+bn(t)]);msg.push('- '+n+' × '+bn(q)+' = ৳'+bn(t))}
+  });
+  msg.push('মোট: ৳'+bn(total)+(ask?' (ঝালমুড়ির দাম বাদে)':''));
+  return {lines:lines,total:total,count:count,ask:ask,msg:msg.join('\n')};
+}
+function render(){
+  document.querySelectorAll('.step').forEach(function(s){
+    var n=cart[s.dataset.item]||0;
+    s.innerHTML=n?'<button type="button" data-a="-" aria-label="কমান">−</button><span class="n">'+bn(n)+'</span><button type="button" data-a="+" aria-label="বাড়ান">+</button>':'<button type="button" class="add" data-a="+">যোগ করুন</button>';
+  });
+  var b=build(),ul=$('lines');ul.innerHTML='';
+  b.lines.forEach(function(l){var li=document.createElement('li');var a=document.createElement('span');a.textContent=l[0];var c=document.createElement('span');c.className='price';c.textContent=l[1];li.appendChild(a);li.appendChild(c);ul.appendChild(li)});
+  $('empty').hidden=b.count>0;$('totrow').hidden=b.count===0;
+  $('total').textContent='৳'+bn(b.total)+(b.ask?' + ঝালমুড়ি':'');
+  $('barText').textContent=bn(b.count)+'টি আইটেম, ৳'+bn(b.total);
+  $('bar').classList.toggle('show',b.count>0);document.body.classList.toggle('has-bar',b.count>0);
+  $('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(b.msg);
+}
+function showErr(t){var e=$('err');e.textContent=t;e.hidden=!t}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button[data-a]');if(!b)return;
+  var n=b.parentNode.dataset.item;cart[n]=Math.max(0,(cart[n]||0)+(b.dataset.a==='+'?1:-1));
+  if(!cart[n])delete cart[n];showErr('');render();
+});
+tableEl.addEventListener('input',function(){try{localStorage.setItem('sb-table',tableEl.value.trim())}catch(e){}showErr('');render()});
+$('barBtn').addEventListener('click',function(){$('order').scrollIntoView({behavior:'smooth'})});
+$('wa').addEventListener('click',function(e){
+  var b=build();
+  if(!b.count){e.preventDefault();showErr('আগে মেনু থেকে কিছু যোগ করুন');return}
+  if(!tableEl.value.trim()){e.preventDefault();showErr('টেবিল নম্বর লিখুন');tableEl.focus();return}
+  if(/X/i.test(WA)){e.preventDefault();showErr('দোকানের WhatsApp নম্বর এখনো বসানো হয়নি')}
+});
+render();
+})();
+</script>
+</body>
+</html>
